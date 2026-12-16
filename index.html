@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مكتبة القلم للكتب والقرطاسية والأدوات الجامعية.">
+    <title>مكتبة القلم | Al-Qalam Library</title>
+
+    <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- رأس الموقع -->
+    <header id="header">
+
+        <div class="logo">
+            <h1>📚 مكتبة القلم</h1>
+            <p>كل ما تحتاجه لرحلتك الجامعية</p>
+        </div>
+
+        <!-- قائمة التنقل -->
+        <nav id="navbar">
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#products">المنتجات</a></li>
+                <li><a href="#faq">الأسئلة الشائعة</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- المحتوى الرئيسي -->
+    <main>
+
+        <!-- القسم الأول: الرئيسية -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+                <h2>مرحباً بك في مكتبة القلم</h2>
+
+                <p>
+                    وجهتك المثالية للحصول على أفضل الكتب
+                    والقرطاسية والأدوات الجامعية.
+                    كل ما تحتاجه للنجاح والتميز تجده لدينا.
+                </p>
+
+                <a href="#products" class="btn">
+                    تصفح منتجاتنا
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- القسم الثاني: من نحن -->
+        <section id="about" class="about">
+
+            <div class="section-title">
+                <h2>من نحن</h2>
+                <p>تعرف على مكتبة القلم</p>
+            </div>
+
+            <div class="about-content">
+
+                <h3>مكتبة القلم... شريكك في رحلة العلم</h3>
+
+                <p>
+                    مكتبة القلم هي مكتبة متخصصة في توفير الكتب
+                    والقرطاسية والأدوات الجامعية التي يحتاجها
+                    الطلاب خلال مسيرتهم التعليمية.
+                </p>
+
+                <p>
+                    نسعى إلى توفير منتجات متنوعة وعالية الجودة
+                    بأسعار مناسبة، لنكون وجهة موثوقة لكل طالب
+                    يبحث عن المعرفة والتميز والإبداع.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- القسم الثالث: المنتجات -->
+        <section id="products" class="products">
+
+            <div class="section-title">
+                <h2>منتجاتنا</h2>
+                <p>اكتشف مجموعة متنوعة من منتجاتنا</p>
+            </div>
+
+            <!-- تصنيفات المنتجات -->
+            <div class="product-categories">
+
+                <button class="filter-btn active" data-filter="all">
+                    جميع المنتجات
+                </button>
+
+                <button class="filter-btn" data-filter="books">
+                    الكتب
+                </button>
+
+                <button class="filter-btn" data-filter="stationery">
+                    القرطاسية
+                </button>
+
+                <button class="filter-btn" data-filter="university">
+                    الأدوات الجامعية
+                </button>
+
+            </div>
+
+            <!-- بطاقات المنتجات -->
+            <div class="product-container">
+
+                <article class="product-card" data-category="books">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500"
+                        alt="كتاب للقراءة"
+                    >
+
+                    <h3>كتاب تطوير الذات</h3>
+
+                    <p>كتاب يساعدك على تطوير مهاراتك وأفكارك.</p>
+
+                    <span class="price">25 شيكل</span>
+
+                    <button class="add-to-cart" data-name="كتاب تطوير الذات">
+                        أضف إلى السلة
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="stationery">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500"
+                        alt="أقلام ملونة"
+                    >
+
+                    <h3>مجموعة أقلام ملونة</h3>
+
+                    <p>أقلام مناسبة للكتابة والرسم والتخطيط.</p>
+
+                    <span class="price">18 شيكل</span>
+
+                    <button class="add-to-cart" data-name="مجموعة أقلام ملونة">
+                        أضف إلى السلة
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="university">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1453738773917-9c3eff1db985?w=500"
+                        alt="أدوات دراسية"
+                    >
+
+                    <h3>آلة حاسبة علمية</h3>
+
+                    <p>أداة أساسية لطلاب التخصصات العلمية.</p>
+
+                    <span class="price">45 شيكل</span>
+
+                    <button class="add-to-cart" data-name="آلة حاسبة علمية">
+                        أضف إلى السلة
+                    </button>
+
+                </article>
+
+
+                <article class="product-card" data-category="stationery">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1517971129774-8a2b38fa128e?w=500"
+                        alt="دفتر ملاحظات"
+                    >
+
+                    <h3>دفتر ملاحظات</h3>
+
+                    <p>دفتر عملي لتدوين المحاضرات والملاحظات.</p>
+
+                    <span class="price">12 شيكل</span>
+
+                    <button class="add-to-cart" data-name="دفتر ملاحظات">
+                        أضف إلى السلة
+                    </button>
+
+                </article>
+
+            </div>
+
+            <!-- سلة المشتريات -->
+            <div class="cart">
+                <h3>
+                    🛒 سلة المشتريات:
+                    <span id="cart-count">0</span>
+                </h3>
+            </div>
+
+        </section>
+
+
+        <!-- القسم الرابع: الأسئلة الشائعة -->
+        <section id="faq" class="faq">
+
+            <div class="section-title">
+                <h2>الأسئلة الشائعة</h2>
+                <p>إجابات عن أكثر الأسئلة التي تهمك</p>
+            </div>
+
+            <div class="faq-container">
+
+                <details class="faq-item">
+                    <summary>ما المنتجات التي توفرها المكتبة؟</summary>
+                    <p>
+                        نوفر الكتب والدفاتر والأقلام والقرطاسية
+                        والأدوات والمستلزمات الجامعية.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>هل تتوفر الكتب الجامعية؟</summary>
+                    <p>
+                        يمكنك التواصل معنا للاستفسار عن توفر
+                        الكتب الخاصة بتخصصك الجامعي.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>كيف يمكنني طلب المنتجات؟</summary>
+                    <p>
+                        يمكنك تصفح المنتجات واختيار ما تحتاجه
+                        ثم التواصل معنا لتأكيد الطلب.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>هل يمكنني الاستفسار عن الأسعار؟</summary>
+                    <p>
+                        نعم، يمكنك التواصل معنا للاستفسار
+                        عن أسعار المنتجات وتفاصيلها.
+                    </p>
+                </details>
+
+            </div>
+
+        </section>
+
+
+        <!-- القسم الخامس: تواصل معنا -->
+        <section id="contact" class="contact">
+
+            <div class="section-title">
+                <h2>تواصل معنا</h2>
+                <p>يسعدنا استقبال استفساراتكم ورسائلكم</p>
+            </div>
+
+            <div class="contact-container">
+
+                <form id="contact-form">
+
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="أدخل اسمك الكامل"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="أدخل بريدك الإلكتروني"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="subject">موضوع الرسالة</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="اكتب موضوع الرسالة"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="message">الرسالة</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="اكتب رسالتك هنا"
+                            required
+                        ></textarea>
+                    </div>
+
+
+                    <button type="submit" class="submit-btn">
+                        إرسال الرسالة
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- تذييل الموقع -->
+    <footer id="footer">
+
+        <div class="footer-content">
+
+            <h2>📚 مكتبة القلم</h2>
+
+            <p>
+                وجهتك الأولى للكتب والقرطاسية
+                والأدوات الجامعية.
+            </p>
+
+            <p class="copyright">
+                جميع الحقوق محفوظة © مكتبة القلم 2026
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ربط ملف JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
